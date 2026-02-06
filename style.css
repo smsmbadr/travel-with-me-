@@ -29,7 +29,7 @@ input, select {
     font-size: 20px;
     padding: 0.3em;
     width: 100%;
-    background-color: bisque;
+    background-color: rgb(241, 136, 7);
     border: 1px solid #CCC;
     border-radius: 10px;
 }
